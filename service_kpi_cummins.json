@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "company": "Cummins - Pune Operations",
+    "dataset": "Service",
+    "generated_on": "2026-09-23 09:31:23",
+    "total_records": 1572
+  },
+  "kpis": [
+    {
+      "kpi_name": "SLA Compliance Rate",
+      "value": 35.69,
+      "unit": "%",
+      "by_priority": {
+        "Critical": 36.7,
+        "High": 36.98,
+        "Low": 34.05,
+        "Medium": 35.11
+      },
+      "status": "Critical"
+    },
+    {
+      "kpi_name": "First-Time-Fix Rate",
+      "value": 72.58,
+      "unit": "%",
+      "by_technician_skill": {
+        "Expert": 92.13,
+        "Junior": 57.72,
+        "Mid-Level": 69.76,
+        "Senior": 82.39
+      },
+      "status": "Watch"
+    },
+    {
+      "kpi_name": "Mean Time To Resolve (MTTR)",
+      "value": 41.39,
+      "unit": "hours (avg)",
+      "avg_downtime_hours": 42.85,
+      "status": "Watch"
+    },
+    {
+      "kpi_name": "Customer Satisfaction Score (CSAT)",
+      "value": 3.37,
+      "unit": "out of 5",
+      "feedback_distribution": {
+        "Average": 39.25,
+        "Good": 28.69,
+        "Poor": 17.11,
+        "Excellent": 13.74,
+        "Very Poor": 1.21
+      },
+      "status": "Watch"
+    },
+    {
+      "kpi_name": "Revenue Mix by Contract Type",
+      "value_inr": 31383782.64,
+      "unit": "INR total revenue (incl. GST)",
+      "revenue_by_contract_pct": {
+        "Out of Warranty - Paid": 65.39,
+        "Extended Warranty": 22.61,
+        "AMC - Comprehensive": 7.53,
+        "AMC - Labor Only": 4.47,
+        "Under Warranty": 0.0
+      },
+      "status": "Info"
+    },
+    {
+      "kpi_name": "Escalation & Reopen Rate",
+      "value": {
+        "escalation_pct": 10.88,
+        "reopen_pct": 8.97
+      },
+      "unit": "%",
+      "status": "Critical"
+    },
+    {
+      "kpi_name": "Service Center SLA Performance Spread",
+      "value_by_center": {
+        "Cummins Service Center - Ranjangaon": 31.98,
+        "Cummins Service Center - Talegaon": 33.46,
+        "Cummins Service Center - Pimpri-Chinchwad": 34.29,
+        "Cummins Service Center - Hadapsar": 35.97,
+        "Cummins Service Center - Kothrud": 38.65,
+        "Cummins Service Center - Chakan": 39.01
+      },
+      "performance_gap_pct_points": 7.03,
+      "unit": "% SLA compliance",
+      "status": "Watch"
+    }
+  ]
+}
+

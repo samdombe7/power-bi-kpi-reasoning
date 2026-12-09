@@ -1,0 +1,46 @@
+{
+    "pipeline_name": "IT_Support_Insight_Collection",
+    "reporting_period": {
+        "start_date": "2022-01-01 00:16:58",
+        "end_date": "2025-12-30 23:45:45"
+    },
+    "kpis": {
+        "total_tickets": {
+            "value": 100000,
+            "unit": "tickets"
+        },
+        "resolution_rate": {
+            "value": 50.13,
+            "unit": "percentage"
+        },
+        "average_resolution_time": {
+            "value": 27.77,
+            "unit": "hours"
+        },
+        "sla_compliance_rate": {
+            "value": null,
+            "unit": "percentage",
+            "status": "requires_additional_data"
+        },
+        "reopen_rate": {
+            "value": 5.04,
+            "unit": "percentage"
+        },
+        "customer_satisfaction": {
+            "average_score": 2.24,
+            "positive_csat_percentage": 28.92,
+            "scale": "0-5"
+        },
+        "backlog_rate": {
+            "value": 39.89,
+            "unit": "percentage"
+        }
+    },
+    "additional_insights": {
+        "most_common_issue": "how_to",
+        "highest_ticket_priority_volume": "low",
+        "most_used_support_channel": "phone_transcript",
+        "most_affected_product_area": "mobile_app",
+        "highest_ticket_customer_segment": "small_business"
+    }
+}

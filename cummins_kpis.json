@@ -1,0 +1,415 @@
+{
+  "kpi_1_revenue_growth_trend": [
+    {
+      "Quarter_Label": "FY24 Q4",
+      "Revenue_INR": 30961500069.82,
+      "Gross_Profit_INR": 8386299798.4800005,
+      "Orders": 76,
+      "Revenue_Cr": 3096.15,
+      "QoQ_Growth_Pct": null
+    },
+    {
+      "Quarter_Label": "FY25 Q1",
+      "Revenue_INR": 24703800024.239998,
+      "Gross_Profit_INR": 7042836072.28,
+      "Orders": 76,
+      "Revenue_Cr": 2470.38,
+      "QoQ_Growth_Pct": -20.21
+    },
+    {
+      "Quarter_Label": "FY25 Q2",
+      "Revenue_INR": 29068200001.22,
+      "Gross_Profit_INR": 7406907352.43,
+      "Orders": 76,
+      "Revenue_Cr": 2906.82,
+      "QoQ_Growth_Pct": 17.67
+    },
+    {
+      "Quarter_Label": "FY25 Q3",
+      "Revenue_INR": 31702700063.38,
+      "Gross_Profit_INR": 9115124998.26,
+      "Orders": 76,
+      "Revenue_Cr": 3170.27,
+      "QoQ_Growth_Pct": 9.06
+    },
+    {
+      "Quarter_Label": "FY25 Q4",
+      "Revenue_INR": 30549200062.58,
+      "Gross_Profit_INR": 8018518369.41,
+      "Orders": 76,
+      "Revenue_Cr": 3054.92,
+      "QoQ_Growth_Pct": -3.64
+    },
+    {
+      "Quarter_Label": "FY26 Q1",
+      "Revenue_INR": 30111800014.44,
+      "Gross_Profit_INR": 7903826642.24,
+      "Orders": 76,
+      "Revenue_Cr": 3011.18,
+      "QoQ_Growth_Pct": -1.43
+    },
+    {
+      "Quarter_Label": "FY26 Q2",
+      "Revenue_INR": 34260100001.04,
+      "Gross_Profit_INR": 9665194592.18,
+      "Orders": 76,
+      "Revenue_Cr": 3426.01,
+      "QoQ_Growth_Pct": 13.78
+    }
+  ],
+  "kpi_2_segment_margin": [
+    {
+      "Business_Segment": "Distribution Business",
+      "Revenue_INR": 31139119344.99,
+      "Gross_Profit_INR": 13058533468.41,
+      "Orders": 81,
+      "Revenue_Cr": 3113.91,
+      "Gross_Margin_Pct": 41.94
+    },
+    {
+      "Business_Segment": "Components",
+      "Revenue_INR": 35851543422.7,
+      "Gross_Profit_INR": 10454396932.6,
+      "Orders": 93,
+      "Revenue_Cr": 3585.15,
+      "Gross_Margin_Pct": 29.16
+    },
+    {
+      "Business_Segment": "Power Systems",
+      "Revenue_INR": 72254312291.44,
+      "Gross_Profit_INR": 18020780053.51,
+      "Orders": 170,
+      "Revenue_Cr": 7225.43,
+      "Gross_Margin_Pct": 24.94
+    },
+    {
+      "Business_Segment": "Engine Business",
+      "Revenue_INR": 72112325177.59,
+      "Gross_Profit_INR": 16004997370.76,
+      "Orders": 188,
+      "Revenue_Cr": 7211.23,
+      "Gross_Margin_Pct": 22.19
+    }
+  ],
+  "kpi_3_regional_performance": [
+    {
+      "Region": "West",
+      "Revenue_INR": 51603538591.630005,
+      "Gross_Profit_INR": 13791110351.92,
+      "Orders": 113,
+      "Avg_Discount_Pct": 5.64,
+      "Revenue_Cr": 5160.35,
+      "Gross_Margin_Pct": 26.73
+    },
+    {
+      "Region": "South",
+      "Revenue_INR": 45615134758.36,
+      "Gross_Profit_INR": 12720132293.43,
+      "Orders": 109,
+      "Avg_Discount_Pct": 6.0,
+      "Revenue_Cr": 4561.51,
+      "Gross_Margin_Pct": 27.89
+    },
+    {
+      "Region": "North",
+      "Revenue_INR": 45608264091.39,
+      "Gross_Profit_INR": 12517742871.28,
+      "Orders": 105,
+      "Avg_Discount_Pct": 5.78,
+      "Revenue_Cr": 4560.83,
+      "Gross_Margin_Pct": 27.45
+    },
+    {
+      "Region": "Central",
+      "Revenue_INR": 34931582899.23,
+      "Gross_Profit_INR": 9381315020.53,
+      "Orders": 101,
+      "Avg_Discount_Pct": 6.66,
+      "Revenue_Cr": 3493.16,
+      "Gross_Margin_Pct": 26.86
+    },
+    {
+      "Region": "East",
+      "Revenue_INR": 33598779896.11,
+      "Gross_Profit_INR": 9128407288.12,
+      "Orders": 104,
+      "Avg_Discount_Pct": 5.98,
+      "Revenue_Cr": 3359.88,
+      "Gross_Margin_Pct": 27.17
+    }
+  ],
+  "kpi_4_new_vs_repeat_mix": [
+    {
+      "Order_Type": "Repeat Order",
+      "Revenue_INR": 120300014270.26,
+      "Orders": 294,
+      "Revenue_Cr": 12030.0,
+      "Pct_of_Revenue": 56.92
+    },
+    {
+      "Order_Type": "New Business",
+      "Revenue_INR": 60891660879.86,
+      "Orders": 158,
+      "Revenue_Cr": 6089.17,
+      "Pct_of_Revenue": 28.81
+    },
+    {
+      "Order_Type": "AMC Renewal",
+      "Revenue_INR": 30165625086.6,
+      "Orders": 80,
+      "Revenue_Cr": 3016.56,
+      "Pct_of_Revenue": 14.27
+    }
+  ],
+  "kpi_5_order_fulfillment": [
+    {
+      "Order_Status": "Delivered",
+      "Orders": 432,
+      "Revenue_INR": 166299292073.68,
+      "Pct_of_Orders": 81.2,
+      "Revenue_Cr": 16629.93
+    },
+    {
+      "Order_Status": "Processing",
+      "Orders": 46,
+      "Revenue_INR": 18308821286.65,
+      "Pct_of_Orders": 8.65,
+      "Revenue_Cr": 1830.88
+    },
+    {
+      "Order_Status": "In Transit",
+      "Orders": 40,
+      "Revenue_INR": 20385522849.69,
+      "Pct_of_Orders": 7.52,
+      "Revenue_Cr": 2038.55
+    },
+    {
+      "Order_Status": "Cancelled",
+      "Orders": 14,
+      "Revenue_INR": 6363664026.7,
+      "Pct_of_Orders": 2.63,
+      "Revenue_Cr": 636.37
+    }
+  ],
+  "kpi_6_collections_risk": [
+    {
+      "Business_Segment": "Components",
+      "Payment_Status": "Overdue",
+      "Revenue_Cr": 166.06,
+      "Pct_of_Segment_Revenue": 4.63
+    },
+    {
+      "Business_Segment": "Components",
+      "Payment_Status": "Paid",
+      "Revenue_Cr": 2639.24,
+      "Pct_of_Segment_Revenue": 73.62
+    },
+    {
+      "Business_Segment": "Components",
+      "Payment_Status": "Pending",
+      "Revenue_Cr": 779.85,
+      "Pct_of_Segment_Revenue": 21.75
+    },
+    {
+      "Business_Segment": "Distribution Business",
+      "Payment_Status": "Overdue",
+      "Revenue_Cr": 126.08,
+      "Pct_of_Segment_Revenue": 4.05
+    },
+    {
+      "Business_Segment": "Distribution Business",
+      "Payment_Status": "Paid",
+      "Revenue_Cr": 2856.05,
+      "Pct_of_Segment_Revenue": 91.72
+    },
+    {
+      "Business_Segment": "Distribution Business",
+      "Payment_Status": "Pending",
+      "Revenue_Cr": 131.78,
+      "Pct_of_Segment_Revenue": 4.23
+    },
+    {
+      "Business_Segment": "Engine Business",
+      "Payment_Status": "Overdue",
+      "Revenue_Cr": 297.62,
+      "Pct_of_Segment_Revenue": 4.13
+    },
+    {
+      "Business_Segment": "Engine Business",
+      "Payment_Status": "Paid",
+      "Revenue_Cr": 6150.77,
+      "Pct_of_Segment_Revenue": 85.29
+    },
+    {
+      "Business_Segment": "Engine Business",
+      "Payment_Status": "Pending",
+      "Revenue_Cr": 762.85,
+      "Pct_of_Segment_Revenue": 10.58
+    },
+    {
+      "Business_Segment": "Power Systems",
+      "Payment_Status": "Overdue",
+      "Revenue_Cr": 135.6,
+      "Pct_of_Segment_Revenue": 1.88
+    },
+    {
+      "Business_Segment": "Power Systems",
+      "Payment_Status": "Paid",
+      "Revenue_Cr": 6191.5,
+      "Pct_of_Segment_Revenue": 85.69
+    },
+    {
+      "Business_Segment": "Power Systems",
+      "Payment_Status": "Pending",
+      "Revenue_Cr": 898.33,
+      "Pct_of_Segment_Revenue": 12.43
+    }
+  ],
+  "kpi_7_product_profit_pareto": [
+    {
+      "Product_Name": "Annual Maintenance Contract",
+      "Revenue_INR": 13130115545.09,
+      "Gross_Profit_INR": 5397512122.12,
+      "Orders": 21,
+      "Profit_Cr": 539.75,
+      "Cumulative_Profit_Pct": 9.38
+    },
+    {
+      "Product_Name": "Genuine Spare Parts Bundle",
+      "Revenue_INR": 11194607914.210001,
+      "Gross_Profit_INR": 4814370689.57,
+      "Orders": 28,
+      "Profit_Cr": 481.44,
+      "Cumulative_Profit_Pct": 17.75
+    },
+    {
+      "Product_Name": "HHP Genset 1000kVA+",
+      "Revenue_INR": 19143726670.54,
+      "Gross_Profit_INR": 4662136937.15,
+      "Orders": 35,
+      "Profit_Cr": 466.21,
+      "Cumulative_Profit_Pct": 25.85
+    },
+    {
+      "Product_Name": "QSK60 High-HP Engine",
+      "Revenue_INR": 18106646956.08,
+      "Gross_Profit_INR": 3988477132.75,
+      "Orders": 43,
+      "Profit_Cr": 398.85,
+      "Cumulative_Profit_Pct": 32.78
+    },
+    {
+      "Product_Name": "C Series Genset 125kVA",
+      "Revenue_INR": 15891847477.53,
+      "Gross_Profit_INR": 3955522029.67,
+      "Orders": 37,
+      "Profit_Cr": 395.55,
+      "Cumulative_Profit_Pct": 39.66
+    },
+    {
+      "Product_Name": "C Series Genset 250kVA",
+      "Revenue_INR": 15065822837.98,
+      "Gross_Profit_INR": 3814754903.74,
+      "Orders": 33,
+      "Profit_Cr": 381.48,
+      "Cumulative_Profit_Pct": 46.29
+    },
+    {
+      "Product_Name": "X15 Engine",
+      "Revenue_INR": 17271654994.58,
+      "Gross_Profit_INR": 3727784726.27,
+      "Orders": 37,
+      "Profit_Cr": 372.78,
+      "Cumulative_Profit_Pct": 52.77
+    },
+    {
+      "Product_Name": "Emission Solutions Kit (BS-VI)",
+      "Revenue_INR": 11236558552.6,
+      "Gross_Profit_INR": 3389219879.96,
+      "Orders": 31,
+      "Profit_Cr": 338.92,
+      "Cumulative_Profit_Pct": 58.66
+    },
+    {
+      "Product_Name": "Gas Generator Set",
+      "Revenue_INR": 12317411856.7,
+      "Gross_Profit_INR": 3059826277.15,
+      "Orders": 32,
+      "Profit_Cr": 305.98,
+      "Cumulative_Profit_Pct": 63.97
+    },
+    {
+      "Product_Name": "B Series Engine",
+      "Revenue_INR": 13307632624.48,
+      "Gross_Profit_INR": 3006055286.36,
+      "Orders": 44,
+      "Profit_Cr": 300.61,
+      "Cumulative_Profit_Pct": 69.2
+    },
+    {
+      "Product_Name": "ISX Series Engine",
+      "Revenue_INR": 12215797685.47,
+      "Gross_Profit_INR": 2800393226.58,
+      "Orders": 38,
+      "Profit_Cr": 280.04,
+      "Cumulative_Profit_Pct": 74.07
+    },
+    {
+      "Product_Name": "Turbocharger Assembly",
+      "Revenue_INR": 9664989494.48,
+      "Gross_Profit_INR": 2795871449.84,
+      "Orders": 21,
+      "Profit_Cr": 279.59,
+      "Cumulative_Profit_Pct": 78.92
+    },
+    {
+      "Product_Name": "C Series Genset 500kVA",
+      "Revenue_INR": 9835503448.69,
+      "Gross_Profit_INR": 2528539905.7999997,
+      "Orders": 33,
+      "Profit_Cr": 252.85,
+      "Cumulative_Profit_Pct": 83.32
+    },
+    {
+      "Product_Name": "L Series Engine",
+      "Revenue_INR": 11210592916.98,
+      "Gross_Profit_INR": 2482286998.8,
+      "Orders": 26,
+      "Profit_Cr": 248.23,
+      "Cumulative_Profit_Pct": 87.63
+    },
+    {
+      "Product_Name": "Fuel Injection System",
+      "Revenue_INR": 7836206920.9800005,
+      "Gross_Profit_INR": 2199453501.12,
+      "Orders": 22,
+      "Profit_Cr": 219.95,
+      "Cumulative_Profit_Pct": 91.46
+    },
+    {
+      "Product_Name": "Filtration System Kit",
+      "Revenue_INR": 7113788454.64,
+      "Gross_Profit_INR": 2069852101.68,
+      "Orders": 19,
+      "Profit_Cr": 206.99,
+      "Cumulative_Profit_Pct": 95.05
+    },
+    {
+      "Product_Name": "Field Service Package",
+      "Revenue_INR": 4841232909.71,
+      "Gross_Profit_INR": 2013422139.52,
+      "Orders": 22,
+      "Profit_Cr": 201.34,
+      "Cumulative_Profit_Pct": 98.55
+    },
+    {
+      "Product_Name": "Extended Warranty Package",
+      "Revenue_INR": 1973162975.98,
+      "Gross_Profit_INR": 833228517.2,
+      "Orders": 10,
+      "Profit_Cr": 83.32,
+      "Cumulative_Profit_Pct": 100.0
+    }
+  ]
+}
+

@@ -1,0 +1,178 @@
+{
+  "dataset": "FY Plan v1 - Targets vs Actuals (synthetic actuals)",
+  "period": "Jan 2024 to Sep 2026",
+  "kpis": {
+    "1_target_attainment": {
+      "name": "Target Attainment (Revenue & Units)",
+      "target_revenue": 566251050,
+      "actual_revenue": 539489310,
+      "revenue_attainment_pct": 95.3,
+      "revenue_gap_vs_target": -26761740,
+      "unit_attainment_pct": 97.9,
+      "seller_segment_months_hitting_target_pct": 52.1,
+      "by_fiscal_year_attainment_pct": {
+        "2024": 93.6,
+        "2025": 95.3,
+        "2026": 96.9
+      }
+    },
+    "2_actual_revenue_growth": {
+      "name": "Actual Revenue Growth (Jan-Sep, like-for-like)",
+      "actual_ytd_revenue": {
+        "2024": 125831520,
+        "2025": 146368050,
+        "2026": 174211660
+      },
+      "growth_2025_vs_2024_pct": 16.3,
+      "growth_2026_vs_2025_pct": 19.0
+    },
+    "3_quarterly_monthly_trend": {
+      "name": "Quarterly & Monthly Attainment Trend",
+      "quarterly_attainment_pct": {
+        "FY2024-Q1": 93.1,
+        "FY2024-Q2": 94.8,
+        "FY2024-Q3": 92.8,
+        "FY2024-Q4": 93.6,
+        "FY2025-Q1": 93.1,
+        "FY2025-Q2": 97.1,
+        "FY2025-Q3": 92.2,
+        "FY2025-Q4": 98.3,
+        "FY2026-Q1": 95.5,
+        "FY2026-Q2": 96.8,
+        "FY2026-Q3": 98.3
+      },
+      "best_quarter": "FY2025-Q4",
+      "worst_quarter": "FY2025-Q3",
+      "best_month": {
+        "month": "Aug 2026",
+        "attainment_pct": 103.5
+      },
+      "worst_month": {
+        "month": "Jan 2024",
+        "attainment_pct": 86.4
+      },
+      "last_3_months_attainment_pct": {
+        "Jul 2026": 94.2,
+        "Aug 2026": 103.5,
+        "Sep 2026": 97.3
+      }
+    },
+    "4_manager_ranking": {
+      "name": "Regional Manager Ranking (Revenue Attainment)",
+      "ranking": [
+        {
+          "rank": 1,
+          "manager": "R. Patel",
+          "attainment_pct": 102.0,
+          "revenue_gap": 1178015
+        },
+        {
+          "rank": 2,
+          "manager": "A. Sharma",
+          "attainment_pct": 96.8,
+          "revenue_gap": -5126200
+        },
+        {
+          "rank": 3,
+          "manager": "M. Johnson",
+          "attainment_pct": 94.5,
+          "revenue_gap": -10310000
+        },
+        {
+          "rank": 4,
+          "manager": "L. Garcia",
+          "attainment_pct": 92.4,
+          "revenue_gap": -8747620
+        },
+        {
+          "rank": 5,
+          "manager": "K. Williams",
+          "attainment_pct": 91.3,
+          "revenue_gap": -3755935
+        }
+      ],
+      "managers_at_or_above_target": 1
+    },
+    "5_region_body_type_attainment": {
+      "name": "Region & Body Type Attainment",
+      "region_attainment_pct": {
+        "Northeast": 96.3,
+        "West": 96.3,
+        "South": 95.4,
+        "Midwest": 91.5
+      },
+      "body_type_attainment_pct": {
+        "SUV": 97.5,
+        "Sedan": 95.2,
+        "Truck": 93.5,
+        "Coupe": 84.1
+      },
+      "weakest_region": "Midwest",
+      "weakest_body_type": "Coupe"
+    },
+    "6_price_realisation": {
+      "name": "Price Realisation vs Plan",
+      "target_avg_selling_price": 21641,
+      "actual_avg_selling_price": 21064,
+      "price_variance_pct": -2.7,
+      "planned_price_vs_mmr_pct": 102.0,
+      "actual_price_vs_mmr_pct": 99.2,
+      "price_vs_mmr_gap_pts": -2.7
+    },
+    "7_dealer_performance_gaps": {
+      "name": "Underperforming Dealers & Seller Performance",
+      "weakest_dealers": [
+        {
+          "seller": "Empire Auto Exchange",
+          "region": "Northeast",
+          "manager": "L. Garcia",
+          "target_revenue": 60466675,
+          "actual_revenue": 54332250,
+          "revenue_gap": -6134425,
+          "attainment_pct": 89.9,
+          "target_hit_pct": 37.9
+        },
+        {
+          "seller": "Silver Dollar Motors",
+          "region": "West",
+          "manager": "A. Sharma",
+          "target_revenue": 29837075,
+          "actual_revenue": 25780910,
+          "revenue_gap": -4056165,
+          "attainment_pct": 86.4,
+          "target_hit_pct": 40.9
+        },
+        {
+          "seller": "Peach State Autos",
+          "region": "South",
+          "manager": "M. Johnson",
+          "target_revenue": 29582575,
+          "actual_revenue": 26541890,
+          "revenue_gap": -3040685,
+          "attainment_pct": 89.7,
+          "target_hit_pct": 47.7
+        },
+        {
+          "seller": "Carolina Car Co",
+          "region": "Midwest",
+          "manager": "K. Williams",
+          "target_revenue": 29730750,
+          "actual_revenue": 27266660,
+          "revenue_gap": -2464090,
+          "attainment_pct": 91.7,
+          "target_hit_pct": 43.9
+        },
+        {
+          "seller": "Great Lakes Motors",
+          "region": "Midwest",
+          "manager": "M. Johnson",
+          "target_revenue": 29054175,
+          "actual_revenue": 26595980,
+          "revenue_gap": -2458195,
+          "attainment_pct": 91.5,
+          "target_hit_pct": 43.2
+        }
+      ]
+    }
+  }
+}
